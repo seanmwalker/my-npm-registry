@@ -1,10 +1,8 @@
 var fs = require('fs');
 var path = require('path');
 var url = require('url');
-// var semver = require('semver');
 var http = require('http');
 var https = require('https');
-var moment = require('moment');
 var baseDir = process.env.BASE_DIR || path.resolve(process.env.HOME, '.my-npm-registry');
 var debugFolder = (process.env.DEBUG_FOLDER || '_debug');
 var debugDir = path.join(baseDir, debugFolder);
@@ -79,7 +77,8 @@ var requestPathMatchesOurData = function (pathSegments) {
 };
 
 var getTimeStamp = function () {
-  return moment().utc().format('YYYY-MM-DDTHH:mm:ss:SSS') + 'Z';
+  // ISO 8601 in UTC, with a colon before the milliseconds (kept for existing stored data).
+  return new Date().toISOString().replace('.', ':');
 };
 
 var savePackage = function (name, version, payload) {

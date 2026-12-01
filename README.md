@@ -6,7 +6,7 @@ A local NPM registry which proxies requests to the public registry if not found 
 You can publish packages to this tool, which intercepts it from going to the public registry. You can also install the packages as well. You simply use the npm command line tool as you normally would. Simply start the tool running, and set this tool's url as your npm clients registry, and you're ready to begin.
 
 ## Install
-From the command line execute `npm install`. This will add the dependencies, and you are ready to start.
+There are no dependencies to install. You only need Node.js.
 
 ## Run the server
 From the command line execute `npm start`. This will start the service listening on its default port. The default port is 8080. You can change the port by setting the environment variable of `PORT` to your chosen port. You can also enable debug mode for very verbos logging by adding the flag of `--debug` to your command line, and remember to start with `node server.js` so the flag is passed through. The information will show up in a variety of files under the $HOME/.my-npm-registry/_debug folder
