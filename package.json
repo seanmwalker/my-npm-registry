@@ -8,9 +8,5 @@
     "start": "node server.js"
   },
   "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "semver": "^5.7.2",
-    "moment": "~2.29.4"
-  }
+  "license": "ISC"
 }
